@@ -1,0 +1,20 @@
+name: HAIDERiFRUIT
+options:
+  bundleIdPrefix: com.haider
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  HAIDERiFRUIT:
+    type: application
+    platform: iOS
+    sources:
+      - path: HAIDERiFRUIT
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.haider.ifruit
+        PRODUCT_NAME: "HAIDER iFRUIT"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: "HAIDER iFRUIT"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
