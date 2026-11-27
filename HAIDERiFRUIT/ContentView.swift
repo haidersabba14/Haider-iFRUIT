@@ -69,14 +69,22 @@ struct ContentView: View {
     @StateObject private var tone = CallTone()
 
     private let contacts = [
-        Contact(name: "Michael De Santa", number: "555-0101", symbol: "person.fill", color: .blue),
-        Contact(name: "Franklin Clinton", number: "555-0102", symbol: "car.fill", color: .green),
-        Contact(name: "Trevor Philips", number: "555-0103", symbol: "flame.fill", color: .orange),
-        Contact(name: "Lester Crest", number: "555-0104", symbol: "眼", color: .purple),
-        Contact(name: "Amanda De Santa", number: "555-0105", symbol: "heart.fill", color: .pink),
-        Contact(name: "Jimmy De Santa", number: "555-0106", symbol: "gamecontroller.fill", color: .indigo),
-        Contact(name: "Lamar Davis", number: "555-0107", symbol: "figure.walk", color: .mint),
-        Contact(name: "Ron Jakowski", number: "555-0108", symbol: "airplane", color: .cyan)
+        Contact(name: "Michael", number: "555-0101", symbol: "person.fill", color: .blue),
+        Contact(name: "Franklin", number: "555-0102", symbol: "car.fill", color: .green),
+        Contact(name: "Trevor", number: "555-0103", symbol: "flame.fill", color: .orange),
+        Contact(name: "Lamar", number: "555-0104", symbol: "figure.walk", color: .mint),
+        Contact(name: "Lester", number: "555-0105", symbol: "eye.fill", color: .purple),
+        Contact(name: "Amanda", number: "555-0106", symbol: "heart.fill", color: .pink),
+        Contact(name: "Jimmy", number: "555-0107", symbol: "gamecontroller.fill", color: .indigo),
+        Contact(name: "Tracey", number: "555-0108", symbol: "music.note", color: .cyan),
+        Contact(name: "Ron", number: "555-0109", symbol: "airplane", color: .teal),
+        Contact(name: "Wade", number: "555-0110", symbol: "person.fill", color: .brown),
+        Contact(name: "Dave Norton", number: "555-0111", symbol: "building.2.fill", color: .gray),
+        Contact(name: "Steve Haines", number: "555-0112", symbol: "star.fill", color: .yellow),
+        Contact(name: "Devin Weston", number: "555-0113", symbol: "briefcase.fill", color: .white),
+        Contact(name: "Simeon", number: "555-0114", symbol: "car.side.fill", color: .orange),
+        Contact(name: "Tonya", number: "555-0115", symbol: "phone.fill", color: .pink),
+        Contact(name: "Beverly", number: "555-0116", symbol: "camera.fill", color: .red)
     ]
 
     var body: some View {
